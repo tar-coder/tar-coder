@@ -1,16 +1,16 @@
-## Hi there 👋
+### မင်္ဂလာပါ! ငါက tar-coder ပါ 👋
 
-<!--
-**tar-coder/tar-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Python** နဲ့ **PHP** ကို အဓိကထားပြီး အသုံးဝင်တဲ့ Tool လေးတွေ၊ Web Application လေးတွေ ဖန်တီးနေတဲ့ Developer တစ်ယောက်ပါ။
 
-Here are some ideas to get you started:
+#### 🛠️ ကျွမ်းကျင်တဲ့ နည်းပညာများ (Tech Stack)
+![Python](https://shields.io)
+![PHP](https://shields.io)
+![Git](https://shields.io)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 လက်ရှိ လုပ်ဆောင်နေတာတွေ
+- 🔭 ကိုယ်ပိုင် Automation Tool လေးတွေ စတင်ရေးသားနေပါတယ်။
+- 🌱 Web Development နဲ့ Scripting ပိုင်းကို ပိုကျွမ်းကျင်အောင် လေ့လာနေပါတယ်။
+
+---
+📊 **GitHub Stats**
+![tar-coder's GitHub stats](https://vercel.app)
